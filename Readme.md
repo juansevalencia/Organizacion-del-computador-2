@@ -1,5 +1,25 @@
-# Organización del computador 2
+# Organización del Computador II
 
-Diciendolo mal y pronto entendí que no hay duendes mágicos adentro de la computadora.
+Repositorio con ejercicios, prácticas y apuntes de la materia Organización del Computador II.
 
-Parciales de 5 horas super intensos, pueden ver en la carpeta de reuperatios y primeros parciales ejemplos
+## Sobre la materia
+
+En esta materia se trabaja a bajo nivel, principalmente con assembler y conceptos de arquitectura de computadoras como manejo de memoria, registros, stack, y optimizaciones a nivel hardware :contentReference[oaicite:0]{index=0}.
+
+## Qué hay en el repo
+
+- Ejercicios prácticos
+- Resoluciones propias
+- Código en assembler
+- Pruebas y experimentos
+
+## Qué aprendí
+
+- Cómo funciona una computadora más allá de los lenguajes de alto nivel  
+- Manejo de memoria, registros y stack  
+- Lectura y escritura de código en assembler  
+- Pensar en términos de eficiencia y bajo nivel  
+
+## Notas
+
+El objetivo de este repo no es ser perfecto sino reflejar el proceso de aprendizaje durante la cursada.
